@@ -1,0 +1,28 @@
+# .gitignore для PC Remote
+
+# Python
+server/.venv/
+server/__pycache__/
+server/actions/__pycache__/
+server/pairing_qr.png
+apk_qr.png
+server/schedules.json
+server/cert.pem
+server/key.pem
+server/devices.json
+server/actions.log*
+server/actions.log
+server/autostart.log
+server/tv.json
+
+# Android / Gradle
+backups/
+android/.gradle/
+android/.gradle-home/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/captures/
+*.apk
+*.iml

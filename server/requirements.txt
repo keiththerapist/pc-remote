@@ -1,0 +1,15 @@
+fastapi==0.110.0
+uvicorn[standard]==0.27.1
+qrcode==7.4.2
+pillow==10.2.0
+cryptography==42.0.5
+pystray==0.19.5
+zeroconf==0.132.2
+psutil==7.2.2
+pycaw==20260921
+comtypes==1.5.0
+winsdk==1.0.0b10
+mss==10.2.0
+screen_brightness_control==0.27.2
+SoundCard==0.4.6
+numpy==2.0.2
